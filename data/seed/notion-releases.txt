@@ -1,0 +1,388 @@
+What’s New – Notion
+Product
+How to
+Enterprise
+Resources
+Notion for
+Enterprise
+Small businesses
+Startups
+Developers
+Discover
+What&#x27;s New
+Customer stories
+Webinars
+Templates
+Consultants
+Blog
+Learn
+Academy
+Product tours
+Help Center
+New: Agent can build forms.
+See what’s new
+Download the
+Notion app
+Pricing
+Request a demo
+Download
+Try Notion
+Try Notion
+Request a demo
+Log in
+Log in
+What’s New
+Keep up with the latest releases, improvements, and fixes.
+Follow @NotionHQ
+↗
+December 1, 2026
+Introducing: Notion Notetaker
+So many folks are using AI note-taking apps now. But where do all those notes go? Do they wind up somewhere the whole team can benefit?
+Now everyone on your team has their own notetaker built right into Notion
+. The more you use it, the better “long-term memory” you’ll have for yourself, your teammates, and all your agents, too.
+Try it here →
+It does all the essential notetaker things …
+… and it does them well. Notion Notetaker transcribes your call (or solo yap), and you get a summary with action items. It works with every video-conferencing tool. And you can sync it with your calendar to start automatically.
+Use Notion’s desktop app for the best experience →
+It captures the context your agents need
+When you connect your agents to Notion, good things happen. 1) They get context from all your meeting transcripts, tasks, and projects: exactly what they need to do good work. 2) They spend fewer tokens when that context is organized and easy to search in Notion.
+Learn how to Notion-pill your agents here →
+Notes become the team’s tasks, docs, and plans
+When you’re in Notion, your notes don’t stay notes. They become a shared doc your team comments on, a project plan with assigned owners and dates, or even a follow-up drafted in your voice.
+See how Brainlabs built a meetings workflow that saves 100 hours per week →
+Speaker labels track who said what
+If you use Zoom or Google Meet, Notion Notetaker gets an extra superpower: speaker labels. Extra helpful to make sure summaries are accurate and action items get routed to the right person.
+Set up Zoom here
+, or
+install the Google Meet extension here
+.
+Your meetings, your rules
+Some notes might benefit the whole team, while others need to stay private. With Notion Notetaker, you control who gets access. Plus, workspace owners can set defaults for where new notes get saved, how consent notices get shared, transcript retention rules, and more.
+Learn more about your security and privacy controls →
+Not another app. Not another bill.
+Why use another app for something already built into Notion? Set up your notetaker once, stay in control of access and permissions, and keep your context organized in one place.
+Why do I need another tool if I can do it right where my team already is in a seamless, integrated way?
+Josh Schachter, Gainsight
+So that’s the new Notion Notetaker.
+You can check out our demo video here
+!
+Try it in your next meeting, and please do share any feedback along the way.
+October 19, 2026
+Agents, rebuilt to do more for less
+Today, Notion AI gets some major upgrades. Introducing:
+→ More capable Notion Agents
+→ A smarter Auto (frontier results, 90% cheaper)
+→ Bring your own AI (BYOK)
+→ Improved Notion MCP
+→ AI Command Center (coming soon)
+→ A new credit system
+Play
+Uh-oh! It looks like your ad blocker is preventing the video from playing.
+Please watch it on
+YouTube
+We rebuilt our agent harness. Again.
+Notion Agents now have their own computer and browser, smarter context management, and a new “Review for me” mode with safety checks.
+They can work on tasks for up to 24 hours. And chats load up to 50% faster on mobile.
+Meet Auto, our upgraded model router 🔀
+Frontier quality at 90% lower cost. Because you shouldn’t need a major in models to  pick one.
+It matches each task to the right model, balancing quality, speed, and cost. If it gets stuck, it changes course.
+And the math is pretty nice, too.
+Across 20+ common tasks, Auto delivered results similar to Opus 5.5 and Astra at about 90% lower average cost.
+Your credits go about 10× further.
+Plus: bring the AI you already pay for.
+Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent.
+Or Bring Your Own Key (now in private alpha for Ent).
+Coming soon: AI Command Center.
+See usage by person, feature, and agent. Set spending limits and alerts. Decide which models and agents your team can use.
+So you’ll always know what’s running, who owns what, and what everything costs.
+Notion MCP is our fastest-growing product ever. We took the hint.
+We overhauled it so your favorite agents can use Notion as a shared brain: find context, remember what matters, and make things you can share.
+Memory sync is live today, with skills via MCP coming soon.
+A new credit system for Notion AI.
+Your agents can do more now, and increasingly Notion Agent, Custom Agents, and many outside AI tools can all work in one place.
+So, now we’re bringing together all AI usage under a new credit system.
+Play
+Uh-oh! It looks like your ad blocker is preventing the video from playing.
+Please watch it on
+YouTube
+Read more about everything new, including our new credit system:
+https://www.notion.com/blog/notion-ai-more-for-less
+October 13, 2026
+3.8
+Notion 3.8: Context for your agents
+Your agents and teams run on context. If you switch agents, add a new tool, or welcome a new teammate, you shouldn’t have to explain everything again. With Notion, there’s a durable, shared place to remember what matters.
+This update is all about context. Connecting data, tools, and skills so you’re free to use any agent or model.
+With so many things changing, your context can stay in Notion.
+Explore connections →
+Connect your agents to Notion with MCP
+Connect an MCP-compatible agent to Notion so it can read your workspace context and update docs and task trackers. Whether you use Claudes, Muses, GrokBots, Dots, or another agent, Notion gives them a shared place to find what they need, so you can switch agents without starting from scratch.
+Set up an agent with Notion →
+And with Notion MCP controls, admins can see who connected each AI tool, check when it was last used, and revoke a person’s access without affecting other connections.
+Set up MCP controls →
+Connect your Notion Agents to 150+ tools with MCP
+Bring the tools your team already uses into Notion. MCP connections let Notion Agent and Custom Agents draw on context
+from
+those tools and take action across them. Create an account brief in Notion using HubSpot pipeline data, add Stripe billing details to a customer health review, or bring Cloudflare infrastructure details into a postmortem. And that’s just the start. ⁠
+Browse 150+ MCP connections →
+Write a skill once. Use it with every agent.
+Skills are the best way to teach agents how you work … and not just for engineers. Now, Notion is the best place to create, share, and keep them current. Sync your Skills across ChatGPT, Claude, and more with the new
+Skills API
+, which loads Skills from Notion into GitHub.
+Already have Skills for your agents? Ask your agent to recreate them in Notion with MCP, then keep building your library there. Here’s a
+quick demo
+, and here are docs to
+learn more
+.
+See every change by every person and agent
+With agents and people making constant updates, version history has never been more important. So we’ve upgraded ours! You get a clearer record across pages
+and
+databases, with highlighted edits, detailed database changes, and attribution. Let your agents work while keeping their changes visible and secure. Review what changed, see who changed it, and restore prior versions with a quick click.
+Learn more →
+Don’t pay twice. Use your ChatGPT plan in Notion.
+Yes, you just read that right. If you have ChatGPT Plus or Pro, your subscription can now cover your AI usage in Notion. Just connect your plan, pick a GPT model, and go. We don’t add a markup. We just want you to have the best tools for the job, for the best price. Available for Business and Enterprise plans. Check out a
+quick demo
+and
+the docs
+.
+Column permissions in databases
+Notion databases give teams and agents a shared, up-to-date source of context. But both teams and agents need the right level of access.
+Column permissions
+were a top requested feature
+for years
+(we spent time getting this one right). They let database owners control which properties each person or agent can view or edit. Recruiting teams can collaborate on candidates without exposing compensation. Support agents can use account context without seeing restricted customer data.
+Watch the trailer
+from one of it’s creators!
+Reintroducing synced databases
+We rebuilt our synced databases, starting with GitHub, Jira, and Salesforce, so your teams and agents always work from the latest data. They’re faster, more reliable, and show a live health status for each sync. They work like any other Notion database, so you can add your own properties, create views, and trigger automations. At Notion, we build customer hubs by syncing Salesforce accounts and linking to meeting notes and feature requests, so every team works from the same current view of each customer.
+Learn more →
+New week, new models
+The labs are at it again. Seven new models all added, including GPT 6.1-Sol, GPT-6 Luna, Opus 5.5, and Sonnet 5.5. Use any of them knowing they’ll all know the latest about your team works.
+And ICYMI, we’ve been evaluating how models perform across a range of knowledge-work tasks, using live anonymized traffic and judged by models. Check out our
+Knowledge Board →
+More ways to connect and govern context
+Redesigned Connections settings
+: Search or browse by category, see how each tool connects, and preview example workflows. Admins can allow only tools verified by Notion or specific tools they choose.
+Notion notifications in Microsoft Teams
+: Get Notion mentions, comments, and access requests in Teams, then reply or respond without switching apps.
+We can’t wait to see how
+Notion can be the backbone of your dock
+.
+September 15, 2026
+3.7
+Notion 3.7: Agent skills for your whole team
+You know how some people are really good at prompting AI? Or they’ve figured out the best way to handle repetitive work? Now they can turn that know-how into a
+skill
+and level up the whole team.
+Skills are reusable instructions that teach AI how your team works.
+Like generating a monthly business review in your team’s format. Or critiquing your doc in the same way your boss would. They’re like team shortcuts for getting repetitive tasks done.
+Create a skill →
+Every AI skill your team needs, in one library
+Great prompts tend to live in one person’s head or otherwise disappear into standalone docs and chats. The skills library gives your workspace one hub for all shared skills.
+Browse the skills library
+→
+Put related skills in a Notion database, then share one skill or the whole database. Each team gets one easy place to find its go-to skills, and everyone stays on the latest version.
+Learn more →
+Write it once, and AI runs it your way
+Chat with Notion Agent to
+create a skill
+from scratch:
+Review this feature proposal using our product, design, and engineering standards.
+Create a new-hire setup checklist using our device and app policies.
+Draft this job description using our leveling framework and approved language.
+Not sure where to start? Notion can also suggest skills based on the work you already do.
+What skills do I need? →
+Run a skill the moment you need it
+Type
+/
+in a Notion Agent chat and choose the skill you want to use. Add any other context, then hit
+Enter
+.
+Run an
+Exec-ready skill
+to turn a draft into a concise executive brief with the takeaway, decisions, risks, and asks. Or
+turn raw notes into a PRD
+. You can also set skills to run automatically.
+Learn more →
+Take your team’s skills to Claude Code, Codex, Cursor, and more
+Take your skills with you, no matter what agent you use. Create and update the skill in Notion, then
+download it to Claude Code, Codex, Cursor, Gemini, or Grok
+.
+Notion writes the skill as a
+SKILL.md
+file, along with approved supporting files. When the skill changes in Notion, it gets marked with a badge so you know to grab the latest version. Your team maintains the instructions in one place and your local agents can follow the same process.
+Learn more →
+Ask your agent to connect GitHub, Amplitude, and more
+Bring more of your work into Notion Agent.
+Just ask it to connect a tool, and it walks you through the setup. You can now connect GitHub, Amplitude, and other tools with the Custom MCP connection so you can grab context, check performance, or take action in the tools your team already uses.
+Connect to GitHub →
+Confirmations keep you in control, so nothing changes in a connected tool until you approve it. Available in beta on Business and Enterprise plans.
+Learn more →
+On the go? Use the Notion Agents iOS app
+Your best ideas won’t wait until you’re back at your desk. The Notion Agents iOS app puts 1,000 agents in your pocket. Capture ideas and voice and photos, prep for a meeting, or spin up a doc when you’re on the move. Give an agent a task and it gets it done before you’re back at your laptop.
+Download and try it out →
+Have your Custom Agent call sub-agents
+Big workflows are rarely one job. Now a Custom Agent can call other Custom Agents as sub-agents
+, each with its own instructions, context, access, and model.
+Learn more →
+A Mobile App PM agent can send bug reports to a triage agent and metrics questions to a reporting agent, then bring the answers back into one Slack update. The primary agent decides when to delegate and uses each response to finish the original work.
+Remote
+runs its IT help desk on five agents this way and saves $500k a year.
+See a real example of using sub-agents to capture and prioritize customer feedback →
+Custom Agents can do the post-meeting work for you
+Every call ends with the same chores: Write the recap, file the action items, ping the people who weren’t there.
+Now Custom Agents can handle post-meeting work automatically.
+Choose which meetings matter, then let a Custom Agent pick up the work as soon as each summary is ready. It gets the transcript and summary, so it can write the status update, file the action items, or send customer feedback to the right database. Available on Business and Enterprise plans.
+Learn more →
+Browse every model, and see which is best for the job
+You get access to all the latest frontier models in Notion, including Opus 5, GPT-5.6 Sol, and Kimi K3.
+The new model picker is redesigned to help you choose the best model for your work, with indicators for speed, intelligence, and costs.
+Also new is the Notion Knowledge Board, which evaluates model performance on real, everyday work.
+Compare models →
+And a few more…
+Embed a Custom Agent in any doc.
+Drop an agent right where the work happens, so anyone on the page can use it.
+See how →
+Custom Agent Insights in the Public API.
+Pull credit usage, completed runs, and status and enable, disable, or set limits for any agent. Business and Enterprise.
+Read the Insights API docs →
+Manage your Workers and connections:
+Open the new Developer section in the sidebar to see every Worker, where it’s connected, and the logs from each run.
+Check it out →
+Agent SDK, now in public beta.
+Continue Custom Agent conversations from anywhere, trigger them from your app, and stream results back. Business and Enterprise.
+Read the Agent SDK docs →
+Developer Portal now lives in Notion.
+Manage your Workers, connections, and personal access tokens in one place.
+Open the portal →
+AI Search is 50% faster.
+Less waiting on answers and agent outputs that use workspace context. Business and Enterprise.
+Give it a try →
+Catch up on your inbox.
+Ask Notion Agent to group notifications, show what needs attention, and help clear the rest.
+Check it out →
+Give skills a try! And share how we can make it better (we’ve got more cooking).
+September 9, 2026
+Control which AI models your agents can use
+What’s on your team’s model roster? That’s up to you. With model controls, workspace owners can choose which AI models are available in Notion Agent and Custom Agents separately, and set a default model for Custom Agents. Keep costs predictable and support your compliance needs while your teams continue building.  Available on Business and Enterprise plans.
+Get started at
+Settings
+→
+Notion AI
+→
+General
+→
+Model controls
+.
+August 28, 2026
+Ask your agent to suggest edits
+Play
+Uh-oh! It looks like your ad blocker is preventing the video from playing.
+Please watch it on
+YouTube
+Your agents can now propose changes instead of making them directly. Ask your agent to
+suggest edits
+, then move top to bottom to approve each one. It’s great when you need line-level changes, like a pass for grammar.
+Get started by asking your agent to “suggest edits.”
+August 19, 2026
+Your Developer Portal, now in the sidebar
+Manage your Workers, connections, and personal access tokens from the new
+Developer
+section of your Notion workspace. See an overview of deployed Workers and logs behind every run.
+Plus, the new
+developer bar
+makes it easy for anyone building with the API to find IDs for the page, database, block, workspace, or user. Copy any one of them, or the full API object, in one click.
+Get started from
+Settings
+→
+Developer
+→
+Enable developer features
+.
+Go there now →
+August 14, 2026
+Model selection, simplified
+Play
+Uh-oh! It looks like your ad blocker is preventing the video from playing.
+Please watch it on
+YouTube
+No more guessing which model to use.
+The model picker now leads with a shortlist of models made for your hardest tasks, and every model has a scorecard to compare speed, intelligence, and cost. Pin your favorites for easy access and dial up the effort when you need a more thorough answer.
+August 7, 2026
+Share context with Custom Agents from the Share menu
+See a doc or database your agent would find useful? Now you can share it directly from the
+Share
+menu. No need to click over to the agent’s settings.
+Learn more about Custom Agent sharing and permissions →
+July 31, 2026
+AI Meeting Notes can now trigger Custom Agents
+Play
+Uh-oh! It looks like your ad blocker is preventing the video from playing.
+Please watch it on
+YouTube
+Custom Agents can now run right after an AI Meeting Note is finished. No more need to manually update status trackers, post recaps to the project channel, or file tickets by hand.
+Here’s a few of our favorite post-meeting workflows:
+Update your project tracker with the latest status
+Post a recap to Slack or email with decisions and next steps
+Turn feedback into tickets for your engineering team
+To get started, open your Custom Agent’s settings, add the
+Meeting note summarized
+trigger, and choose which meetings kick it off. After your next call, your agent will get to work.
+Learn more about Custom Agent triggers
+→
+Next page
+We shape our tools,
+and thereafter our tools shape us.
+Marshall McLuhan
+Product
+Features
+What&#x27;s New
+Notion AI
+Pricing
+Request a demo
+Download
+Explore more
+Resources
+Customer stories
+Connections
+Marketplace
+Help Center
+Academy
+Community
+Company
+About us
+Careers
+Security
+Status
+Terms & privacy
+Your privacy rights
+Notion for
+Enterprise
+Small businesses
+Startups
+Developers
+Explore more
+English (US)
+English (US)
+Bahasa Indonesia
+Dansk
+Deutsch
+English (UK)
+Español (España)
+Español (Latinoamérica)
+Français (France)
+Italiano
+Nederlands
+Norsk
+Português (Brasil)
+Suomi
+Svenska
+Tiếng Việt
+עברית
+العربية
+ภาษาไทย
+한국어
+日本語
+简体中文
+繁體中文
+Cookie settings
+© 2026 Notion Labs, Inc.

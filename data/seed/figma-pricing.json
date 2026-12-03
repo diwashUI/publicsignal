@@ -1,0 +1,11 @@
+{
+  "slug": "figma-pricing",
+  "url": "https://www.figma.com/pricing/",
+  "fetched_at": "2026-12-03T03:41:45.137Z",
+  "http_status": 200,
+  "raw_bytes": 2812984,
+  "text_lines": 807,
+  "text_chars": 27829,
+  "sha256_clean_text": "9e464106df73a4cf232150382ace65cb7c339d17c260b4a1c1f850300a3562f0",
+  "raw_file": "data/seed/raw/figma-pricing-2026-12-03T03-41-37-857Z.html"
+}

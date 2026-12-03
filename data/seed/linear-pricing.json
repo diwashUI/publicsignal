@@ -1,0 +1,11 @@
+{
+  "slug": "linear-pricing",
+  "url": "https://linear.app/pricing",
+  "fetched_at": "2026-12-03T03:41:37.858Z",
+  "http_status": 200,
+  "raw_bytes": 831749,
+  "text_lines": 444,
+  "text_chars": 5653,
+  "sha256_clean_text": "e10e49e7fff61f99fa477450ec9680c7990c5e00ac6e2f2695e948ec530444e9",
+  "raw_file": "data/seed/raw/linear-pricing-2026-12-03T03-41-37-857Z.html"
+}

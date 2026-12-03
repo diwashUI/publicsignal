@@ -1,0 +1,11 @@
+{
+  "slug": "linear-changelog",
+  "url": "https://linear.app/changelog",
+  "fetched_at": "2026-12-03T03:41:39.845Z",
+  "http_status": 200,
+  "raw_bytes": 2016227,
+  "text_lines": 1574,
+  "text_chars": 68428,
+  "sha256_clean_text": "4706fbc6ebf96f2030097f4b31fa5521020ca12b490f5a0da2777e71ff8e97c9",
+  "raw_file": "data/seed/raw/linear-changelog-2026-12-03T03-41-37-857Z.html"
+}

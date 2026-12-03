@@ -1,0 +1,47 @@
+{
+  "run_at": "2026-12-03T03-41-37-857Z",
+  "results": [
+    {
+      "slug": "linear-pricing",
+      "url": "https://linear.app/pricing",
+      "status": 200,
+      "chars": 5653,
+      "hash": "e10e49e7fff6"
+    },
+    {
+      "slug": "linear-changelog",
+      "url": "https://linear.app/changelog",
+      "status": 200,
+      "chars": 68428,
+      "hash": "4706fbc6ebf9"
+    },
+    {
+      "slug": "notion-pricing",
+      "url": "https://www.notion.com/pricing",
+      "status": 200,
+      "chars": 22844,
+      "hash": "ed45149e498e"
+    },
+    {
+      "slug": "notion-releases",
+      "url": "https://www.notion.com/releases",
+      "status": 200,
+      "chars": 19516,
+      "hash": "c58ad7fca140"
+    },
+    {
+      "slug": "figma-pricing",
+      "url": "https://www.figma.com/pricing/",
+      "status": 200,
+      "chars": 27829,
+      "hash": "9e464106df73"
+    },
+    {
+      "slug": "figma-changelog",
+      "url": "https://www.figma.com/release-notes/",
+      "status": 200,
+      "chars": 8318,
+      "hash": "94f5635861c6"
+    }
+  ]
+}

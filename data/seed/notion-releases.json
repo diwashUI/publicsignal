@@ -1,0 +1,11 @@
+{
+  "slug": "notion-releases",
+  "url": "https://www.notion.com/releases",
+  "fetched_at": "2026-12-03T03:41:43.443Z",
+  "http_status": 200,
+  "raw_bytes": 266318,
+  "text_lines": 388,
+  "text_chars": 19516,
+  "sha256_clean_text": "c58ad7fca140ff53b2bd543c74710da20664ef72c1e1f3fd4c2de339e3eed9f0",
+  "raw_file": "data/seed/raw/notion-releases-2026-12-03T03-41-37-857Z.html"
+}

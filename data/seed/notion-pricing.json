@@ -1,0 +1,11 @@
+{
+  "slug": "notion-pricing",
+  "url": "https://www.notion.com/pricing",
+  "fetched_at": "2026-12-03T03:41:41.655Z",
+  "http_status": 200,
+  "raw_bytes": 409543,
+  "text_lines": 510,
+  "text_chars": 22844,
+  "sha256_clean_text": "ed45149e498e1da85a82809322ab112c66b6cbbc615d107d2b869114cdc08a7d",
+  "raw_file": "data/seed/raw/notion-pricing-2026-12-03T03-41-37-857Z.html"
+}

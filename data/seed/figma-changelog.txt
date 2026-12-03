@@ -1,0 +1,352 @@
+Figma product news and release notes
+Skip to main content
+Products
+What you can do in figma
+Design and explore
+Build and ship products
+Explore all products
+Figma Design
+Design and prototype in one place
+Figma Make
+Prompt to code anything you can imagine
+Figma Weave
+AI workflows for imagery, video, audio, and more
+Dev Mode
+Translate designs into code
+Figma Motion
+New
+Animate your designs
+Figma Specs
+Beta
+Capture intent and share context
+FigJam
+Collaborate with a digital whiteboard
+Figma Slides
+Co-create presentations
+Figma Draw
+Illustrate with advanced vector tools
+Figma Sites
+Beta
+Publish fully responsive websites
+Figma Buzz
+Beta
+Produce on-brand assets at scale
+Additional product resources
+AI workflows
+Release notes
+Downloads
+Solutions
+Use cases
+Design systems
+Prototyping
+UX design
+Web design
+Wireframing
+Online whiteboard
+Agile
+Strategic planning
+Brainstorming
+Diagramming
+Product development
+Web development
+Design handoff
+See all solutions
+Roles
+Design
+Engineering
+Product managers
+Organizations
+Enterprise
+Education
+Government
+Community
+Events
+Learn best practices at virtual events
+User groups
+Join a local Friends of Figma group
+Customer stories
+Read about leading product teams
+Resources
+Shortcut: The Figma blog
+Stories about how products take shape—and shape our world
+Get started
+Plugins
+UI kits
+Icons
+Widgets
+Templates
+Tools
+Partners
+See all
+Learn
+Best practices
+Reports & insights
+Resource library
+Demos
+Webinars
+Help center
+Figma Support
+Pricing
+Log in
+Contact sales
+Get started
+Get started for free
+Log in
+Contact sales
+Get started
+Get started for free
+Release Notes
+Keep up with Figma’s latest product news, or subscribe to RSS to be the first to know when new releases and updates go live.
+Copy RSS feed URL
+Filter
+Showing 58 results
+Dec 2, 2026
+Manage guest membership by email domain
+New release
+Figma Design
+Administration
+Collaboration
+Copy link
+Dec 2, 2026
+Manage guest membership by email domain
+New release
+Figma Design
+Administration
+Collaboration
+Copy link
+Enterprise admins can now set guest membership permissions by email domain, which override their default guest membership setting. This allows admins to spend less time on manual approvals while keeping control over who can join.
+Available on Enterprise plans starting today.
+Learn more in the help center
+Nov 30, 2026
+Publish templates and skills to a workspace
+New release
+FigJam
+Figma Slides
+Figma Make
+AI
+Design systems
+Copy link
+Nov 30, 2026
+Publish templates and skills to a workspace
+New release
+FigJam
+Figma Slides
+Figma Make
+AI
+Design systems
+Copy link
+You can now publish templates (for FigJam, Slides, and Make) and skills to a workspace, alongside existing organization and team publishing options. This gives you more customization and control over how internal resources are distributed across your business unit or department.
+Rolling out to Enterprise plans today.
+Learn more about publishing templates (for
+FigJam
+,
+Slides
+, and
+Make
+) and
+skills
+.
+Nov 23, 2026
+Figma’s agent is now in FigJam and Slides
+New release
+Update
+AI
+FigJam
+Figma Slides
+Collaboration
+Design
+Copy link
+Nov 23, 2026
+Figma’s agent is now in FigJam and Slides
+New release
+Update
+AI
+FigJam
+Figma Slides
+Collaboration
+Design
+Copy link
+A meeting to prepare, a question to explore, a presentation to pull together—start with what you’re working on. Figma’s agent is now generally available in FigJam and Figma Slides on all paid plans, with connectors and attachments supported in both.
+Bring in context from tools like Hex, Slack, and Asana to generate and populate boards, diagrams, and decks.
+Turn messy FigJam boards into an organized Spec with a clear summary and next steps your team, and your agents, can act on.
+Start a deck from an attached Spec outline and brand template, then tighten the story and visuals for presentation: split crowded slides, sharpen takeaways, and draft speaker notes tailored to your audience.
+Here’s how you can get the most out of the agent in FigJam and Figma Slides.
+Learn more about using the Figma agent in FigJam and Slides
+Nov 20, 2026
+Smoother FigJam collaboration and navigation on mobile
+New release
+FigJam
+Mobile apps
+Figma Design
+Assets
+Collaboration
+Diagramming
+Copy link
+Nov 20, 2026
+Smoother FigJam collaboration and navigation on mobile
+New release
+FigJam
+Mobile apps
+Figma Design
+Assets
+Collaboration
+Diagramming
+Copy link
+New improvements to Figma’s mobile app for smoother collaboration and navigation in FigJam to join the improvements made in Figma Design.
+Here’s what’s new:
+→ Comment indicators:
+easily find where new comments are
+→ Frame preview slider:
+quickly move between nested sections
+→ Page dropdown:
+easily access and switch between pages
+→ Share links:
+send the exact page or section you’re viewing
+→ Export individual sections and images:
+choose from different format and size options
+→ Resume where you left off:
+reopen exactly where you left off, no need to re-navigate
+Download the app here
+Nov 19, 2026
+Work with the Figma agent in dev mode
+New release
+Dev Mode
+AI
+Development
+Copy link
+Nov 19, 2026
+Work with the Figma agent in dev mode
+New release
+Dev Mode
+AI
+Development
+Copy link
+Prompt the Figma agent in dev mode to inspect and understand designs. Compare versions, ask for code snippets, and get download links to download assets in bulk.
+Learn more in the help center
+Nov 18, 2026
+Generate multiple images from a single prompt
+Update
+Figma Design
+FigJam
+Figma Slides
+Figma Draw
+Assets
+Copy link
+Nov 18, 2026
+Generate multiple images from a single prompt
+Update
+Figma Design
+FigJam
+Figma Slides
+Figma Draw
+Assets
+Copy link
+Get to the right image faster by generating multiple options when using Make image or Edit image in Figma.
+One model, multiple images: Have a single image model generate two, four, or six images from one prompt, so you spend less time re-prompting.
+Multiple models, one image each: Run your prompt across up to three image models at once to see each model’s interpretation side by side, then keep the one you like best.
+Learn more in the help center
+Nov 17, 2026
+Manage an allowlist of approved OAuth apps, including MCP clients
+New release
+Figma Design
+Administration
+Copy link
+Nov 17, 2026
+Manage an allowlist of approved OAuth apps, including MCP clients
+New release
+Figma Design
+Administration
+Copy link
+Admins can use an allowlist of approved OAuth apps, including MCP clients like Cursor and Claude Code, to manage which apps their teams can use. Admins will also be able to review app requests and manage approved apps within the new Extensions tab in the admin console.
+Rolling out to Organization and Enterprise plans over the coming days.
+Learn more in the help center
+Nov 12, 2026
+Design in 3D, natively in Figma, and ship directly to code
+New release
+Figma Design
+Design
+Copy link
+Nov 12, 2026
+Design in 3D, natively in Figma, and ship directly to code
+New release
+Figma Design
+Design
+Copy link
+With 3D transform, a new effect in Figma, you can rotate objects along the x, y, and z axes using on-canvas handles and live previews. Build 3D designs from scratch, or let the Figma agent compose them for you. Adjust perspective and depth to build full 3D scenes, then pair with Figma Motion to animate flips, turns, and perspective shifts. When it’s time to build, copy the CSS from Dev Mode or send designs directly to your coding agent with the Figma MCP.
+Learn more about 3D transform
+Load more
+Figma Socials
+Product
+Figma Design
+Figma Make
+Figma Weave
+New
+Dev Mode
+Figma Motion
+New
+Figma Specs
+Beta
+FigJam
+Figma Slides
+Figma Draw
+Figma Sites
+Beta
+Figma Buzz
+Beta
+Figma agent
+Design and explore
+Build and ship products
+AI workflows
+Release notes
+MCP catalog
+Downloads
+Plans
+Pricing
+Enterprise
+Organization
+Professional
+Use cases
+UI design
+UX design
+Wireframing
+Diagramming
+Prototyping
+Brainstorming
+Presentation Maker
+Online whiteboard
+Strategic planning
+Mind mapping
+AI website generator
+AI design generator
+AI app builder
+AI UI generator
+Weave AI tool
+Resources
+Blog
+Best practices
+Gradient Library
+Gradient Generator
+GIF maker
+Color wheel
+Colors
+Color picker
+Font Library
+Templates
+Developers
+Integrations
+Affiliate program
+Resource library
+Reports and insights
+Support
+Status
+Legal and privacy
+Modern slavery statement
+Climate disclosure statement
+Impressum
+Company
+Events
+Customers
+Careers
+Newsroom
+Brand assets
+English

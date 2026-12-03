@@ -1,0 +1,11 @@
+{
+  "slug": "figma-changelog",
+  "url": "https://www.figma.com/release-notes/",
+  "fetched_at": "2026-12-03T03:41:47.338Z",
+  "http_status": 200,
+  "raw_bytes": 2121556,
+  "text_lines": 352,
+  "text_chars": 8318,
+  "sha256_clean_text": "94f5635861c65c0cc4ea3fdf9dd5babb5ce4911ca73a9c4c32d88b2471c88c98",
+  "raw_file": "data/seed/raw/figma-changelog-2026-12-03T03-41-37-857Z.html"
+}

@@ -1,0 +1,143 @@
+{
+  "run_at": "2026-12-03T03:42:41.719Z",
+  "refetch": [
+    {
+      "slug": "figma-changelog",
+      "url": "https://www.figma.com/release-notes/",
+      "stored_sha": "94f5635861c6",
+      "http_status": 200,
+      "new_sha": "94f5635861c6",
+      "changed": false,
+      "lines_added": 0,
+      "lines_removed": 0,
+      "sample_added": [],
+      "sample_removed": []
+    },
+    {
+      "slug": "figma-pricing",
+      "url": "https://www.figma.com/pricing/",
+      "stored_sha": "9e464106df73",
+      "http_status": 200,
+      "new_sha": "9e464106df73",
+      "changed": false,
+      "lines_added": 0,
+      "lines_removed": 0,
+      "sample_added": [],
+      "sample_removed": []
+    },
+    {
+      "slug": "linear-changelog",
+      "url": "https://linear.app/changelog",
+      "stored_sha": "4706fbc6ebf9",
+      "http_status": 200,
+      "new_sha": "4706fbc6ebf9",
+      "changed": false,
+      "lines_added": 0,
+      "lines_removed": 0,
+      "sample_added": [],
+      "sample_removed": []
+    },
+    {
+      "slug": "linear-pricing",
+      "url": "https://linear.app/pricing",
+      "stored_sha": "e10e49e7fff6",
+      "http_status": 200,
+      "new_sha": "e10e49e7fff6",
+      "changed": false,
+      "lines_added": 0,
+      "lines_removed": 0,
+      "sample_added": [],
+      "sample_removed": []
+    },
+    {
+      "slug": "notion-pricing",
+      "url": "https://www.notion.com/pricing",
+      "stored_sha": "ed45149e498e",
+      "http_status": 200,
+      "new_sha": "ed45149e498e",
+      "changed": false,
+      "lines_added": 0,
+      "lines_removed": 0,
+      "sample_added": [],
+      "sample_removed": []
+    },
+    {
+      "slug": "notion-releases",
+      "url": "https://www.notion.com/releases",
+      "stored_sha": "c58ad7fca140",
+      "http_status": 200,
+      "new_sha": "c58ad7fca140",
+      "changed": false,
+      "lines_added": 0,
+      "lines_removed": 0,
+      "sample_added": [],
+      "sample_removed": []
+    }
+  ],
+  "mutations": [
+    {
+      "id": "M1",
+      "name": "price rise on Linear Basic",
+      "expected": "pricing change",
+      "got": "pricing change",
+      "lines_added": 1,
+      "lines_removed": 1,
+      "pass": true
+    },
+    {
+      "id": "M2",
+      "name": "price cut on Notion Plus",
+      "expected": "pricing change",
+      "got": "pricing change",
+      "lines_added": 2,
+      "lines_removed": 2,
+      "pass": true
+    },
+    {
+      "id": "M3",
+      "name": "new feature line added to releases",
+      "expected": "feature launch",
+      "got": "feature launch",
+      "lines_added": 3,
+      "lines_removed": 0,
+      "pass": true
+    },
+    {
+      "id": "M4",
+      "name": "cookie banner line added",
+      "expected": "noise",
+      "got": "noise",
+      "lines_added": 2,
+      "lines_removed": 0,
+      "pass": true
+    },
+    {
+      "id": "M5",
+      "name": "date stamp only changes",
+      "expected": "noise",
+      "got": "noise",
+      "lines_added": 1,
+      "lines_removed": 1,
+      "pass": true
+    },
+    {
+      "id": "M6",
+      "name": "identical text, no change",
+      "expected": "no change",
+      "got": "no change",
+      "lines_added": 0,
+      "lines_removed": 0,
+      "pass": true
+    },
+    {
+      "id": "M7",
+      "name": "plan renamed, price same",
+      "expected": "feature launch",
+      "got": "unclassified",
+      "lines_added": 1,
+      "lines_removed": 1,
+      "pass": false
+    }
+  ],
+  "mutation_score": "6/7"
+}
