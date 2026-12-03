@@ -24,6 +24,13 @@ Early prototype. Landing page, real seed data, change-detection test,
 eval starter set. No accounts, no auth, no crawler schedule, no AI
 calls yet. The build plan is 14 days, about 1 to 2 hours a day.
 
+Landing page upgraded Dec 3 (same day, after feedback that Day 1 was
+too blank): interactive snapshot demo for the three seeded competitors,
+a sample brief built from eval case E1 (labeled as a test case, Linear
+did not actually raise the price), a real green/red diff view from the
+M1 and M4 test cases, and a published eval dashboard showing 6 of 7
+with the M7 miss stated plainly. All content from real seed data only.
+
 ## Day 1 findings (real, measured)
 
 Seed data: 6 public pages fetched live on Dec 3, 2026, from Linear,
