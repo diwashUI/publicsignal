@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "fetch:seed": "node scripts/fetch-seed.mjs",
+    "test:change-detection": "node scripts/test-change-detection.mjs"
   },
   "dependencies": {
     "next": "16.5.0",

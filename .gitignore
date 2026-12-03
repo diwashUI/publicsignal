@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# seed raw HTML is regenerable via npm run fetch:seed
+data/seed/raw/
+# change-detection run reports churn; keep latest.json only
+data/snapshots/*
+!data/snapshots/latest.json
